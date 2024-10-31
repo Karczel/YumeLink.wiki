@@ -1,6 +1,6 @@
 Welcome to the YumeLink wiki!
 
-* [[Project Plan]]
+* [[Project Development Plan]]
 * [[Database UML Diagram]]
 * [[UML to Relations]]
 * [[Normalization]]
