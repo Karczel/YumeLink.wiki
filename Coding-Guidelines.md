@@ -1,6 +1,7 @@
 * style
 * coding conventions
 * DRY - Don't repeat yourself
+* Don't reinvent the wheel
 * Query optimization
 * Error Handling
 * Sensitive data settings
