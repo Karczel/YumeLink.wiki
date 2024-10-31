@@ -1,4 +1,4 @@
-# YumeLink project documentation index
+# Project documentation index
 
 ## Project convention
 * [[Project Development Plan]]
