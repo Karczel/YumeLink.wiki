@@ -12,4 +12,4 @@ YumeLink is a social media web application project for the purpose of learning a
 * [[Data Normalization]]
 
 
-_We only included a few from ISP project development principles as deemed necessary to the app's development, since there wasn't any wiki quality requirement and we have only 4 weeks for the project in total._
+_We only included a few documentation from ISP project development principles as deemed necessary to the app's development, since there wasn't any wiki quality requirement except for **Database Design** and we have only 4 weeks for the project in total._
