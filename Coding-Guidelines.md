@@ -7,3 +7,5 @@
 * Sensitive data settings
 * Testing
 * Resolve conflicts with group review and merge.
+* issue format
+* merge request format
