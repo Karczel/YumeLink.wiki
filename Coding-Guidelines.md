@@ -37,6 +37,7 @@ class Author(models.Model):
 ```
 ### Don't reinvent the wheel
 Use built-in libraries and standard functions instead of recreating them. Prefer well-tested third-party libraries for common tasks.
+### Example:
 ```py
 from django.contrib.auth.decorators import login_required
 
@@ -44,9 +45,56 @@ from django.contrib.auth.decorators import login_required
 def dashboard(request):
     return render(request, 'dashboard.html')
 ```
-* Query optimization
-* Error Handling
-* Sensitive data settings
+### Query optimization
+Use efficient data retrieval strategies, such as limiting fields selected, avoiding unnecessary joins, and leveraging indexing where applicable.
+- Prefer parameterized queries to avoid SQL injection.
+When possible, avoid redundant queries by caching frequently accessed data.
+### Example:
+```py
+books = Book.objects.select_related('author').only('title', 'author__name')
+```
+### Error Handling
+- Handle exceptions gracefully using try-except blocks.
+- For complex functions, log exceptions with meaningful error messages to facilitate debugging.
+- Do not expose sensitive error messages in production.
+### Example:
+```py
+try:
+    room = Room.objects.get(id=room_id)
+except Room.DoesNotExist:
+    raise Http404("Room not found")
+```
+### Sensitive data settings
+Keep sensitive data, such as SECRET_KEY, database credentials, and API keys, in a .env file, using django-environ or python-decouple for environment variable management.
+1. Install django-environ or Install python-decouple:
+```py
+pip install django-environ
+```
+```py
+pip install python-decouple
+```
+2. Create a .env file in the root of your project
+```py
+# .env file
+SECRET_KEY=your-secret-key-here
+DEBUG=False
+DATABASE_URL=postgres://user:password@localhost:5432/mydatabase
+ALLOWED_HOSTS=yourdomain.com
+```
+3. Configure settings.py to use python-decouple or use django-environ:
+```py
+# settings.py
+import environ
+
+# Initialize environment variables
+env = environ.Env()
+environ.Env.read_env()  # Reads .env file
+```
+```py
+# settings.py
+from decouple import config
+```
+
 * Testing
 * Resolve conflicts with group review and merge.
 * issue format
