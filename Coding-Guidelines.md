@@ -35,7 +35,7 @@ class Author(models.Model):
     def __str__(self):
         return f"{self.first_name} {self.last_name}"
 ```
-### Don't reinvent the wheel
+## Don't reinvent the wheel
 Use built-in libraries and standard functions instead of recreating them. Prefer well-tested third-party libraries for common tasks.
 ### Example:
 ```py
@@ -45,7 +45,7 @@ from django.contrib.auth.decorators import login_required
 def dashboard(request):
     return render(request, 'dashboard.html')
 ```
-### Query optimization
+## Query optimization
 Use efficient data retrieval strategies, such as limiting fields selected, avoiding unnecessary joins, and leveraging indexing where applicable.
 - Prefer parameterized queries to avoid SQL injection.
 When possible, avoid redundant queries by caching frequently accessed data.
@@ -53,7 +53,7 @@ When possible, avoid redundant queries by caching frequently accessed data.
 ```py
 books = Book.objects.select_related('author').only('title', 'author__name')
 ```
-### Error Handling
+## Error Handling
 - Handle exceptions gracefully using try-except blocks.
 - For complex functions, log exceptions with meaningful error messages to facilitate debugging.
 - Do not expose sensitive error messages in production.
@@ -64,8 +64,9 @@ try:
 except Room.DoesNotExist:
     raise Http404("Room not found")
 ```
-### Sensitive data settings
+## Sensitive data settings
 Keep sensitive data, such as SECRET_KEY, database credentials, and API keys, in a .env file, using django-environ or python-decouple for environment variable management.
+### Example:
 1. Install django-environ or Install python-decouple:
 ```py
 pip install django-environ
@@ -94,8 +95,31 @@ environ.Env.read_env()  # Reads .env file
 # settings.py
 from decouple import config
 ```
+## Testing
+Write unit tests using Django’s TestCase and ensure adequate test coverage.
+### Example:
+```py
+from django.test import TestCase
+from .models import Room
 
-* Testing
-* Resolve conflicts with group review and merge.
-* issue format
-* merge request format
+class RoomTest(TestCase):
+    def test_room_creation(self):
+        room = Room.objects.create(name="Deluxe", price=10000)
+        self.assertEqual(room.name, "Deluxe")
+```
+## Resolve conflicts with group review and merge.
+Ensure code is reviewed via GitHub Pull Requests before merging to the main branch. Use meaningful commit messages.
+### Example:
+```py
+git commit -m "Added user data to database system"
+```
+## Issue format
+Use a structured format for all issues. All issue form configuration files must begin with name, description, and body key-value pairs.
+### Example:
+```py
+name:
+description:
+body:
+```
+
+## merge request format
