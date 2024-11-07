@@ -20,6 +20,15 @@ def calculate_area(radius):
 ```
 
 ## coding conventions
+Use meaningful and descriptive names for variables, functions, classes, etc.
+### Example:
+```py
+bad
+c1 = Circle(1,2)
+
+good
+circle_1 = Circle(1,2)
+```
 ## DRY - Don't repeat yourself
 Avoid duplicating code. If you find yourself repeating similar code in different parts of the project, refactor it into reusable functions, classes, or mixings.
 ### Example:
