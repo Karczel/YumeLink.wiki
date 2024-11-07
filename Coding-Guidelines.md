@@ -117,9 +117,37 @@ git commit -m "Added user data to database system"
 Use a structured format for all issues. All issue form configuration files must begin with name, description, and body key-value pairs.
 ### Example:
 ```py
-name:
-description:
-body:
+<feature in merge's purpose>
+<what you did (list)>
+- what you did 1
+- ...
+<may conflict> (optional)
+- <file affected> 
+- <existing feature affected>
+
+<how to use on your device after this merge> (optional) (can mention in code-text-channal in discord instead>
+1. step 1
+2. ...
+
+<notes> (Optional)
+- what else should team knows
+```
+or
+
+```py
+Logging and sign in with OAuth
+- replaced current log in and sign in method with OAuth
+
+May conflict
+- url.py
+- user sign in and log in feature
+
+How to use on your device
+1. log in
+2. choose OAuth option
+3. log in with your email
+
+Note:
+- after you signed in you should see your user object in mongoDB
 ```
 
-## merge request format
