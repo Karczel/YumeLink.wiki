@@ -19,7 +19,7 @@ def calculate_area(radius):
     return 3.14159 * radius ** 2
 ```
 
-## coding conventions
+## Coding conventions
 Use meaningful and descriptive names for variables, functions, classes, etc.
 ### Example:
 ```py
