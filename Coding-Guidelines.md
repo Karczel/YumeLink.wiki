@@ -117,6 +117,16 @@ git commit -m "Added user data to database system"
 Use a structured format for all issues. All issue form configuration files must begin with name, description, and body key-value pairs.
 ### Example:
 ```py
+name:
+description:
+body:
+### Example:
+```
+
+## Merge request format
+Use a structured format for merge requests.
+### Example:
+```py
 <feature in merge's purpose>
 <what you did (list)>
 - what you did 1
