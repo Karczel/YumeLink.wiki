@@ -128,8 +128,6 @@ Use a structured format for all issues. All issue form configuration files must 
 ```py
 name:
 description:
-body:
-### Example:
 ```
 
 ## Merge request format
