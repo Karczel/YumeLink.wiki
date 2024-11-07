@@ -127,7 +127,7 @@ Use a structured format for all issues. All issue form configuration files must 
 ### Example:
 ```py
 name:
-description:
+todo-details:
 ```
 
 ## Merge request format
