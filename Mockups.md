@@ -1,9 +1,33 @@
 # YumeLink Mockup
 
-## Start Page
+## Home Page
 
 <img src="https://github.com/user-attachments/assets/994cbb26-397a-41eb-a1c3-39ecae4ed5c9" alt="Screenshot 2024-11-12 191212" width="500"/>
 
+## Profile Page
 
-![Screenshot 2024-11-12 191212](https://github.com/user-attachments/assets/994cbb26-397a-41eb-a1c3-39ecae4ed5c9)
+<img src="https://github.com/user-attachments/assets/dee51137-3f1f-4fa9-bfbd-fc588ae6f351" alt="image" width="500">
+
+## Notification
+
+<img src="https://github.com/user-attachments/assets/5c08610e-a749-459a-9aa9-856fc35ce155" alt="image" width="500">
+
+## Follower Page
+
+<img src="https://github.com/user-attachments/assets/88abe8af-d5e0-45b9-8485-22a58df4b21e" alt="Screenshot 2024-11-12 200420" width="500">
+
+## Create Post
+
+<img src="https://github.com/user-attachments/assets/f2afffae-09dd-406d-bf40-27b535d74114" alt="Screenshot 2024-11-12 191720" width="500">
+
+## Login Page
+
+<img src="https://github.com/user-attachments/assets/ece4ab44-a4b7-440b-90aa-2811ea9f809a" alt="Screenshot 2024-11-12 192037" width="500">
+
+
+
+
+
+
+
 
