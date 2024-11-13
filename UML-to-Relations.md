@@ -1,16 +1,17 @@
 # UML class Relationships to Relation tables explanation
 ## 1. User posts content
 
-
-This represents posts made by users in the system. Each user can create multiple posts, allowing for a one-to-many relationship between the User table and the Post table
+This relation represents posts made by users in the system. Each user can create multiple posts, allowing for a one-to-many relationship between the User table and the Post table
 
 ## 2. Chatroom
 This relation represents chat rooms that users can join. Each chat room is identified by a unique chat_id and has a chat_name for easy identification. Users can participate in multiple chat rooms, enabling group conversations or topic-specific discussions within the application.
 
-## 3.
-This represent the blocking relationships between users, allowing for a many-to-many association where one user can block multiple users
+## 3. User Block
+This relation represents the blocking relationships between users, allowing for a many-to-many association where one user can block multiple users
 
-## 4.
+## 4. User Follow
+This relation represents the following relationships between users, allowing for a many-to-many association where one user can follow each other.
+
 ## 5.
 ## 6.
 ## 7.
