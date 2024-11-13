@@ -23,10 +23,27 @@ This relation represents the following relationships between users, allowing for
 ## 5. Message
 ![Message 2024-11-13 160352](https://github.com/user-attachments/assets/dd20fa33-fd2f-4ea8-a476-9f2e3599cebc)
 
-## 6.
-## 7.
-## 8.
-## 9.
+This relation represents messages sent by users in chat rooms. Each message is associated with one user (sender_id) and one chat room (chat_id). However, each chat room can contain multiple messages, reflecting the many-to-one relationship between Message and ChatRoom
+
+## 6. Comment
+
+
+This table represents comments made by users on posts. Each comment is linked to a specific user (sender_id) and a specific post (post_id). This setup allows each post to have multiple comments from different users, reflecting the one-to-many relationship between Post and Comment.
+
+## 7. Tag
+
+
+The table serves to organize and categorize posts within the application, allowing users to easily find and filter posts based on relevant keywords. Each tag can be associated with one or more posts, and each post can have multiple tags, facilitating a many-to-many relationship between posts and tags.
+
+## 8. Likes
+
+
+Each record represents a like given by a specific user (liker_id) on a specific post (post_id). This setup enables a many-to-many relationship between User and Post, as each user can like multiple posts, and each post can receive multiple likes.
+
+## 9. Shares
+
+
+Each user can share multiple posts, and each post can be shared by multiple users, creating a many-to-many relationship between User and Post through the Shares table.
 
 # Translated Relations Result
 | Relation    | Attribute                     | Foreign keys                                     |
