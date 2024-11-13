@@ -26,21 +26,25 @@ This relation represents the following relationships between users, allowing for
 This relation represents messages sent by users in chat rooms. Each message is associated with one user (sender_id) and one chat room (chat_id). However, each chat room can contain multiple messages, reflecting the many-to-one relationship between Message and ChatRoom
 
 ## 6. Comment
+![Comment 2024-11-13 160715](https://github.com/user-attachments/assets/577f525b-1a29-4d06-973a-47f7aab03ca3)
 
 
 This table represents comments made by users on posts. Each comment is linked to a specific user (sender_id) and a specific post (post_id). This setup allows each post to have multiple comments from different users, reflecting the one-to-many relationship between Post and Comment.
 
 ## 7. Tag
+![Tag 2024-11-13 160756](https://github.com/user-attachments/assets/679afe8d-b1cf-40c3-b1b0-48d1bf174ca1)
 
 
 The table serves to organize and categorize posts within the application, allowing users to easily find and filter posts based on relevant keywords. Each tag can be associated with one or more posts, and each post can have multiple tags, facilitating a many-to-many relationship between posts and tags.
 
 ## 8. Likes
+![Likes 2024-11-13 160901](https://github.com/user-attachments/assets/275726c5-d3c9-4965-acff-ad9ffcf45dfa)
 
 
 Each record represents a like given by a specific user (liker_id) on a specific post (post_id). This setup enables a many-to-many relationship between User and Post, as each user can like multiple posts, and each post can receive multiple likes.
 
 ## 9. Shares
+![Shares 2024-11-13 160930](https://github.com/user-attachments/assets/2d7b2186-33da-4149-854b-f7261c833c8c)
 
 
 Each user can share multiple posts, and each post can be shared by multiple users, creating a many-to-many relationship between User and Post through the Shares table.
