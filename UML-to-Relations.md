@@ -1,6 +1,9 @@
 # UML class Relationships to Relation tables explanation
 ## 1. User posts content
 
+![Screenshot 2024-11-13 160018](https://github.com/user-attachments/assets/60d7e537-d6be-40dd-af27-de58953e1096)
+
+
 This relation represents posts made by users in the system. Each user can create multiple posts, allowing for a one-to-many relationship between the User table and the Post table
 
 ## 2. Chatroom
