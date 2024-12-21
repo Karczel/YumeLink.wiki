@@ -8,4 +8,4 @@
 | 5 | Revise Database model | In progress |
 | 6 | Implement features | To do |
 | 7 | Implement features | To do |
-| 8 | Improvise UI | To do |
+| 8 | Improvise UI and CI test | To do |
