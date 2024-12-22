@@ -1,2 +1,2 @@
 # Database UML for the project
-![DBProject-DB UML drawio (8)](https://github.com/user-attachments/assets/3b3a15ee-6699-43c7-b3c1-f5b4a04cfdd4)
+![DBProject-DB UML drawio (9)](https://github.com/user-attachments/assets/f82f5e21-2f38-4e22-841b-dc0e702fc606)
