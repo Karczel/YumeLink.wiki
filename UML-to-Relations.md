@@ -1,5 +1,5 @@
 # UML class Relationships to Relation tables explanation
-**Updating**
+**Updating**<br>
 Translating directly from UML we've got:
 | Relation    | Attribute                       |
 |---------------|-------------------------------|
