@@ -11,6 +11,7 @@ _*data instances in the following examples are abstract values for demonstration
 
 ### 1NF: All attributes contain atomic values.
 - allowed_actions can be divided into each allowed actions that holds bool value instead.
+
 | chatrank_id | chatrank_name | delete_chatroom | change_chatroom_name |
 |-------------|---------------|-----------------|----------------------|
 | 1           | member        | false           | false                |
