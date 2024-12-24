@@ -391,8 +391,8 @@ Followers may choose whether they want to be notified whenever a Post is created
 | Relation    | Attribute                     | Foreign keys                                     |
 |-------------|-------------------------------|--------------------------------------------------|
 | Post        | post_id<br>user_id<br>post_content<br>timestamp<br>filter_content | user_id: User(user_id)                          |
-| Follower    | user_id<br>follower_id<br>notify           | user_id: User(user_id)<br>follower_id: User(user_id) |
-| Blocker     | blocker_id<br>blocked_id         | blocker_id: User(user_id)<br>blocked_id: User(user_id) |
+| Follow    | user_id<br>follower_id<br>notify           | user_id: User(user_id)<br>follower_id: User(user_id) |
+| Block     | blocker_id<br>blocked_id         | blocker_id: User(user_id)<br>blocked_id: User(user_id) |
 | User        | user_id<br>username<br>email<br>password<br>user_name<br>birthday<br>bio<br>profile<br>header<br>color<br>language<br>filter_content |                                                 |
 | UserChat    | user_id<br>chat_id               | user_id: User(user_id)<br>chat_id: ChatRoom(chat_id) |
 |UserInterest|user_id<br>tag_id|user_id: User(user_id)<br>tag_id : Tag(tag_id)|
