@@ -5,7 +5,6 @@ YumeLink is a social media web application project for the purpose of learning a
 * [[Project Development Plan]]
 * [[Coding Guidelines]]
 * [[Mockups]]
-* [[Requirements]]
 * [[Domain Diagram]]
 
 ## Database Design
