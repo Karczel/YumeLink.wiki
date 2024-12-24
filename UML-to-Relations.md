@@ -1,14 +1,15 @@
 # UML class Relationships to Relation tables explanation
 <br>
-Translating directly from UML we've got:
+Translating directly from UML we've got: 
+
 | Relation    | Attribute                       |
 |---------------|-------------------------------|
 |Post           | post_id<br>post_content<br>timestamp<br>filter_content |
 |User           | user_id |
 |ChatRoom       | chatroom_id |
-|ChatRequest    | chat request_id<br>action<br>status |
+|ChatRequest    | chatrequest_id<br>action<br>status |
 |ChatRole       | chatrole_id |
-|ChatRank       | chatrank_id<br>allowed_actions |
+|ChatRank       | chatrank_id<br>chatrank_name<br>allowed_actions |
 |Message        | message_id<br>message_content<br>timestamp |
 |Comment        | comment_id<br>comment_content<br>timestamp |
 |Tag            | tag_id<br>tag_content |
@@ -276,7 +277,7 @@ Followers may choose whether they want to be notified whenever a Post is created
 |ChatRole|...<br>user_id<br>chatroom_id|user_id : User(user_id)<br>chatroom_id :ChatRoom(chatroom_id)|
 
 ## 26. Chat role references a Rank
-![image](https://github.com/user-attachments/assets/30b08665-b637-47bc-864e-47ff057e4cb2)
+![image](https://github.com/user-attachments/assets/3cb1a564-a427-4175-ac0c-8a0d3a97f701)
 <br>
 **Explaination:** Each User have a Ranking within a ChatRoom (admin, moderator, vip, member, etc.)
 
@@ -399,7 +400,7 @@ Followers may choose whether they want to be notified whenever a Post is created
 | ChatRoom    | chat_id<br>chat_name<br>profile||
 |ChatRequest|chatrequest_id<br>chat_id<br>sender<br>receiver<br>action<br>status|chat_id : ChatRoom(chat_id)<br>sender : User(user_id)<br>receiver : User(user_id)|
 |ChatRole|chatrole_id<br>user_id<br>chatroom_id<br>chatrank_id|user_id : User(user_id)<br>chatroom_id : ChatRoom(chatroom_id)<br>chatrank_id : ChatRank(chatrank_id)|
-|ChatRank|chatrank_id<br>allowed actions||
+|ChatRank|chatrank_id<br>chatrank_name<br>allowed_actions||
 | Message     | message_id<br>user_id<br>chat_id<br>message_content<br>timestamp | user_id: User(user_id)<br>chat_id: ChatRoom(chat_id) |
 | Comment     | comment_id<br>user_id<br>post_id<br>comment_content<br>timestamp | user_id: User(user_id)<br>post_id: Post(post_id) |
 | Tag         | tag_id<br>tag_content            |                                                 |
