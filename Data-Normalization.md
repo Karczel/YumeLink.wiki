@@ -6,8 +6,8 @@ _*data instances in the following examples are abstract values for demonstration
 | chatrank_id | chatrank_name | allowed_actions |
 |-------------|---------------|-----------------|
 | 1           | member        | []              |
-| 2           | admin         | [delete_chatroom, change_chatroom_name]|
-| 3           | moderator     | [change_chatroom_name] |
+| 2           | admin         | [can_delete_chatroom, can_change_chatroom_name]|
+| 3           | moderator     | [can_change_chatroom_name] |
 
 ### 1NF: All attributes contain atomic values.
 - allowed_actions can be divided into each allowed actions that holds bool value instead.
